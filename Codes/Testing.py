@@ -1,8 +1,6 @@
 from pathlib import Path
 
-ROOT = Path(
-    r"C:\Users\Khair\Documents\UTeM\Sem 5\Workshop 2\Datasets"
-)
+ROOT = Path(__file__).resolve().parent.parent / "Datasets"
 
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 MAX_DEPTH = 3
