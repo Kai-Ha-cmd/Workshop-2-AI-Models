@@ -1,0 +1,39 @@
+Model: Disease Classifier
+Test images: 2545
+Accuracy: 0.5340
+
+                                             precision    recall  f1-score   support
+
+                      Bacterial Leaf Blight     0.0000    0.0000    0.0000        63
+                                 Brown Spot     1.0000    0.2222    0.3636        63
+                          Chilli __Whitefly     1.0000    0.7000    0.8235        10
+                         Chilli __Yellowish     1.0000    0.4444    0.6154         9
+                         Chilli__Anthracnos     1.0000    0.2326    0.3774        43
+                        Chilli__Damping_Off     0.8889    0.8000    0.8421        10
+                    Chilli__Leaf_Curl_Virus     0.3333    0.1000    0.1538        10
+                          Chilli__Leaf_Spot     1.0000    0.7000    0.8235        10
+                Chilli__Veinal_Mottle_Virus     0.9091    1.0000    0.9524        10
+                           Chilli___healthy     0.1887    1.0000    0.3175        10
+                          Healthy Rice Leaf     0.9636    0.8154    0.8833        65
+                                 Leaf Blast     0.6364    0.4590    0.5333        61
+                                 Leaf scald     0.3939    0.8387    0.5361        62
+              Pepper__bell___Bacterial_spot     1.0000    0.4545    0.6250        99
+                     Pepper__bell___healthy     0.9343    0.8707    0.9014       147
+                      Potato___Early_blight     0.9010    0.9100    0.9055       100
+                       Potato___Late_blight     0.9333    0.4200    0.5793       100
+                           Potato___healthy     0.2308    0.2000    0.2143        15
+                              Sheath Blight     0.4173    0.9355    0.5771        62
+                      Tomato_Bacterial_spot     0.9756    0.1887    0.3162       212
+                        Tomato_Early_blight     0.7000    0.0700    0.1273       100
+                         Tomato_Late_blight     0.7842    0.7842    0.7842       190
+                           Tomato_Leaf_Mold     1.0000    0.3158    0.4800        95
+                  Tomato_Septoria_leaf_spot     0.6160    0.4350    0.5099       177
+Tomato_Spider_mites_Two_spotted_spider_mite     0.9474    0.1078    0.1935       167
+                        Tomato__Target_Spot     0.0357    0.0071    0.0119       140
+      Tomato__Tomato_YellowLeaf__Curl_Virus     0.9347    0.8500    0.8903       320
+                Tomato__Tomato_mosaic_virus     0.1800    0.9730    0.3038        37
+                             Tomato_healthy     0.2020    1.0000    0.3362       158
+
+                                   accuracy                         0.5340      2545
+                                  macro avg     0.6933    0.5460    0.5165      2545
+                               weighted avg     0.7324    0.5340    0.5252      2545

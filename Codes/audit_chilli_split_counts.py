@@ -1,0 +1,60 @@
+
+from pathlib import Path
+from collections import Counter
+
+project = Path(__file__).resolve().parent.parent
+dataset = project / "Datasets" / "Chilli_Cleaned"
+
+splits = ["train", "valid", "test"]
+extensions = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
+
+results = {}
+
+# Count images in every class for each split
+for split in splits:
+    split_dir = dataset / split
+    counts = Counter()
+
+    for class_dir in split_dir.iterdir():
+        if not class_dir.is_dir():
+            continue
+
+        image_count = sum(
+            1 for file in class_dir.rglob("*")
+            if file.is_file()
+            and file.suffix.lower() in extensions
+        )
+
+        counts[class_dir.name] = image_count
+
+    results[split] = counts
+
+# Get all class names
+classes = sorted(
+    set().union(*(counts.keys() for counts in results.values()))
+)
+
+print("\nCHILLI DATASET SPLIT DISTRIBUTION")
+print("=" * 90)
+
+print(f"{'Class':<30}{'Train':>10}{'Valid':>10}{'Test':>10}{'Total':>10}")
+print("-" * 90)
+
+for class_name in classes:
+    train = results["train"].get(class_name, 0)
+    valid = results["valid"].get(class_name, 0)
+    test = results["test"].get(class_name, 0)
+    total = train + valid + test
+
+    print(f"{class_name:<30}{train:>10}{valid:>10}{test:>10}{total:>10}")
+
+print("-" * 90)
+
+for split in splits:
+    print(f"Total {split.capitalize():<10}: {sum(results[split].values())}")
+
+total_images = sum(
+    sum(results[split].values()) for split in splits
+)
+
+print(f"Total images       : {total_images}")

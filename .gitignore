@@ -1,0 +1,39 @@
+# Python environments
+.venv/
+venv/
+env/
+.venv.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (case-sensitive folder names)
+Datasets/
+datasets/
+dataset/
+raw_data/
+processed_data/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+*~ 
+.$*.bkp
+
+# TensorFlow logs
+logs/
+tensorboard/

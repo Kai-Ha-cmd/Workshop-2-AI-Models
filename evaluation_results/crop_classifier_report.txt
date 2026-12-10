@@ -1,0 +1,15 @@
+Model: Crop Classifier
+Test images: 2545
+Accuracy: 0.8888
+
+              precision    recall  f1-score   support
+
+      Chilli     1.0000    0.7679    0.8687       112
+      Pepper     0.9928    0.5610    0.7169       246
+      Potato     0.9851    0.3070    0.4681       215
+        Rice     0.9543    1.0000    0.9766       376
+      Tomato     0.8585    1.0000    0.9239      1596
+
+    accuracy                         0.8888      2545
+   macro avg     0.9581    0.7272    0.7908      2545
+weighted avg     0.9026    0.8888    0.8707      2545
